@@ -1,0 +1,17 @@
+{
+  "node_id": "node2",
+  "http_addr": ":8082",
+  "raft_addr": ":8083",
+  "join_addr": "127.0.0.1:8081",
+  "peers": [
+    "127.0.0.1:8081",
+    "127.0.0.1:8085"
+  ],
+  "raft": {
+    "heartbeat_timeout": "1s",
+    "election_timeout": "1s",
+    "commit_timeout": "50ms",
+    "snapshot_interval": "30s",
+    "snapshot_threshold": 1024
+  }
+}
